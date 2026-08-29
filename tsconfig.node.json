@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "types": ["node"],
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@buffet/shared": ["./packages/shared/index.ts"]
+    }
+  },
+  "include": [
+    "packages/backend/**/*.ts",
+    "packages/shared/**/*.ts",
+    "vitest.config.ts",
+    "packages/ui/vite.config.ts",
+    "packages/shared/__tests__/**/*.ts",
+    "packages/sim-engine/**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@buffet/sim-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./simulation.ts",
+  "exports": {
+    ".": "./simulation.ts",
+    "./world": "./world.ts",
+    "./worker": "./worker.ts"
+  },
+  "dependencies": {
+    "@buffet/shared": "workspace:*"
+  }
+}

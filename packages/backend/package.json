@@ -1,0 +1,16 @@
+{
+  "name": "@buffet/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx --watch server.ts",
+    "start": "tsx server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.0",
+    "@buffet/shared": "workspace:*",
+    "@hono/node-server": "^1.13.7",
+    "hono": "^4.7.10"
+  }
+}
